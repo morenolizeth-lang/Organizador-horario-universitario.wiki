@@ -1,4 +1,4 @@
-# 1.	Configura la integración Jira-GitHub.
+## 1.	Configura la integración Jira-GitHub.
 Se integraron Jira y GitHub para relacionar las historias de usuario con las actividades realizadas en el repositorio
 
 <img width="921" height="468" alt="image" src="https://github.com/user-attachments/assets/2059e969-594f-4ce1-928b-05e6ca82bb70" />
